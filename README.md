@@ -1,6 +1,6 @@
 # Substrings
 
-My solution to the **Substrings** assignment from [The Odin Project](https://www.theodinproject.com/).
+My solution to the **Substrings** assignment from [The Odin Project](https://www.theodinproject.com/lessons/ruby-sub-strings).
 
 ## Description
 
